@@ -6,26 +6,26 @@
 class Gitst < Formula
   desc "Live, glanceable git status TUI for small terminal panes"
   homepage "https://github.com/dfallman/gitst"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/dfallman/gitst/releases/download/0.2.1/gitst-0.2.1-aarch64-apple-darwin.tar.gz"
-      sha256 "737c6588907ae32292f65d99d8fd0a9c01478ee37770dc5e7e615a9218a29369"
+      url "https://github.com/dfallman/gitst/releases/download/0.2.2/gitst-0.2.2-aarch64-apple-darwin.tar.gz"
+      sha256 "8fd539f5ae1c8fc446893fd95d384afd2b130990d699857bfd1babf71c90ef9b"
     else
-      url "https://github.com/dfallman/gitst/releases/download/0.2.1/gitst-0.2.1-x86_64-apple-darwin.tar.gz"
-      sha256 "e65804b5cac4fbe8a0885587567aec55493466b822d8c479b048a4eca5e08845"
+      url "https://github.com/dfallman/gitst/releases/download/0.2.2/gitst-0.2.2-x86_64-apple-darwin.tar.gz"
+      sha256 "5e1092fe05306e0253c5e3c27e182166f734159bc07cb7b8f71c9033020cb1f2"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/dfallman/gitst/releases/download/0.2.1/gitst-0.2.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7dd71a201df0d8c849d8b4ff55ba222dd72ced289a4c0e010973e6e0f407ef94"
+      url "https://github.com/dfallman/gitst/releases/download/0.2.2/gitst-0.2.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2a1019fc7825a0005c7c15c764fc9bb690e0056c1290e2625d464a9489047152"
     else
-      url "https://github.com/dfallman/gitst/releases/download/0.2.1/gitst-0.2.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fa37b0092e7af88ace70c44395cab4c1d9328964c51437f2a25c21e22dcd5dd9"
+      url "https://github.com/dfallman/gitst/releases/download/0.2.2/gitst-0.2.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f9cbbaf5578f59699fa104128404b3046f12461c9f6709de2635f3f748b0aa36"
     end
   end
 
