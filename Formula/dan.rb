@@ -6,26 +6,26 @@
 class Dan < Formula
   desc "Fast, friendly, zero-fuss terminal text editor"
   homepage "https://github.com/dfallman/dan"
-  version "0.6.4"
+  version "0.6.5"
   license "GPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/dfallman/dan/releases/download/0.6.4/dan-0.6.4-aarch64-apple-darwin.tar.gz"
-      sha256 "1d3d2cd66e241ee21316c525c4da2d482c2b1e0241bb7843b9c062a163d884ab"
+      url "https://github.com/dfallman/dan/releases/download/0.6.5/dan-0.6.5-aarch64-apple-darwin.tar.gz"
+      sha256 "41355da7899bea3f32c24bfc991e11a6e41fd307a2f9f5c9cb91009d6ad6492b"
     else
-      url "https://github.com/dfallman/dan/releases/download/0.6.4/dan-0.6.4-x86_64-apple-darwin.tar.gz"
-      sha256 "7b55d37b371852e0f0dfad2295b4a95c21737ab7fbc43f7895f17d7525b8ab60"
+      url "https://github.com/dfallman/dan/releases/download/0.6.5/dan-0.6.5-x86_64-apple-darwin.tar.gz"
+      sha256 "0eac80217d34e51e84009231a137615f4033d2e5997754ab51a226276fd67813"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/dfallman/dan/releases/download/0.6.4/dan-0.6.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "21bd8d4e6b0d736b3c63cc971b44beda36e52b0716f09b3029b41c800da262ea"
+      url "https://github.com/dfallman/dan/releases/download/0.6.5/dan-0.6.5-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b019e5a16ac8f6d0042e26c2a0978d8c7e2afdde22ace353d2d31ed76f7bfdd9"
     else
-      url "https://github.com/dfallman/dan/releases/download/0.6.4/dan-0.6.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "93d6693f34267c79a9c90360e12f6255fee7a4f8ce57eb457d2ebb42f3abd18e"
+      url "https://github.com/dfallman/dan/releases/download/0.6.5/dan-0.6.5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "750e58da15166a70a5178b30a24a56ee93e1e73bd76e5a965e6766614778c353"
     end
   end
 
